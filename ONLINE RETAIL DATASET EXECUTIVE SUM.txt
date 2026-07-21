@@ -1,0 +1,31 @@
+ ONLINE RETAIL DATASET: EXECUTIVE SUMMARY REPORT
+
+
+1. PROJECT OVERVIEW
+   Analyzed 541,909 raw e-commerce order logs using SQL to evaluate revenue drivers, geographic sales concentration, seasonal trends, and customer purchasing frequency.
+
+2. DATA CLEANING HIGHLIGHTS
+
+   Total Raw Records Processed    541,909
+   Duplicate Lines Deleted        5,268
+   Missing Customer IDs Handled   135,080
+   Returns/Cancelled Orders       Filtered (Quantity > 0 AND UnitPrice > 0)
+   Cleaned Order Baseline         18,536 Unique Invoices across 4,339 Customers
+
+3. KEY METRICS SUMMARY
+
+   Total Net Revenue           ~£9.74 Million
+   Average Item Unit Price      £3.12
+   Peak Sales Volume Month      November (£1.46 Million)
+   Core Geographic Market       United Kingdom (84%+ Total Gross Revenue)
+
+4. ACTIONABLE RECOMMENDATIONS
+
+   Domestic Retention: Focus loyalty campaigns on UK customers, who generate over £8.18M of overall platform volume.
+   VIP Accounts Program: Create a key account tier for the 223 clients ordering 11+ times, as top accounts generate over £250k each.
+   Q4 Inventory Ramp-up: Increase stock of top decor/gift items (Regency Cakestand, T-Light Holders) prior to September to prepare for       peak November demand.
+
+
+
+
+
