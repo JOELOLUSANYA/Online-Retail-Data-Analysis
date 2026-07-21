@@ -11,14 +11,14 @@ This project presents an end-to-end data analysis workflow performed on an e-com
 * **Total Raw Record Count:** **541,909 records**
 * **Primary Key / Line Item Identifiers:** `InvoiceNo` (Transaction ID) paired with `StockCode` (Product SKU)
 * **Schema & Data Types:**
-  * `InvoiceNo` (NVARCHAR) — Unique transaction identifier; prefixed with 'C' for cancelled orders.
-  * `StockCode` (NVARCHAR) — Product SKU identifier.
-  * `Description` (NVARCHAR) — Product title/name.
-  * `Quantity` (INT) — Units purchased per transaction line.
-  * `InvoiceDate` (DATETIME) — Order timestamp.
-  * `UnitPrice` (FLOAT) — Unit price per product in GBP (£).
-  * `CustomerID` (FLOAT/INT) — Unique client identification number.
-  * `Country` (NVARCHAR) — Country of customer residence.
+  * InvoiceNo` (NVARCHAR) — Unique transaction identifier; prefixed with 'C' for cancelled orders.
+  * StockCode` (NVARCHAR) — Product SKU identifier.
+  * Description` (NVARCHAR) — Product title/name.
+  * Quantity` (INT) — Units purchased per transaction line.
+  * InvoiceDate` (DATETIME) — Order timestamp.
+  * UnitPrice` (FLOAT) — Unit price per product in GBP (£).
+  * CustomerID` (FLOAT/INT) — Unique client identification number.
+  * Country` (NVARCHAR) — Country of customer residence.
 
 ---
 
@@ -40,23 +40,23 @@ Data quality screening revealed missing customer identifiers, duplicate records,
 
  Issue Identified | Cleaning Action Taken | Records Impacted |
 
-| **Missing Customer IDs* | Filtered out nulls for customer queries | 135,080 rows |
-| **Missing Descriptions** | Imputed missing values with `'Unknown'` | 1,454 rows |
-| **Duplicate Transactions** | Removed exact duplicates via `ROW_NUMBER()` | 5,268 rows |
-| **Returns / Cancellations** | Filtered to `Quantity > 0` and `InvoiceNo NOT LIKE 'C%'` | ~10,624 rows |
-| **Zero/Negative Unit Prices** | Filtered to `UnitPrice > 0` | 2,515 rows |
+ **Missing Customer IDs* | Filtered out nulls for customer queries | 135,080 rows |
+ **Missing Descriptions** | Imputed missing values with `'Unknown'` | 1,454 rows |
+ **Duplicate Transactions** | Removed exact duplicates via `ROW_NUMBER()` | 5,268 rows |
+ **Returns / Cancellations** | Filtered to `Quantity > 0` and `InvoiceNo NOT LIKE 'C%'` | ~10,624 rows |
+ **Zero/Negative Unit Prices** | Filtered to `UnitPrice > 0` | 2,515 rows |
 
 
 ## Task 3: Exploratory Data Analysis (EDA)
 
 ### 1. Summary Statistics (Numerical Features)
 
-| Metric | Quantity | Unit Price (£) | Line Total Sales (£) |
-| :--- | :--- | :--- | :--- |
-| **Minimum** | 1 | £0.001 | £0.001 |
-| **Maximum** | 80,995 | £13,541.33 | £168,469.60 |
-| **Average (Mean)** | ~10.65 units | £3.12 | £20.86 |
-| **Standard Deviation** | 156.24 | £35.04 | £270.83 |
+ Metric | Quantity | Unit Price (£) | Line Total Sales (£) |
+ :--- | :--- | :--- | :--- |
+ **Minimum** | 1 | £0.001 | £0.001 |
+ **Maximum** | 80,995 | £13,541.33 | £168,469.60 |
+ **Average (Mean)** | ~10.65 units | £3.12 | £20.86 |
+ **Standard Deviation** | 156.24 | £35.04 | £270.83 |
 
 
 ### 2. Transaction Baseline & Order Frequency Distribution
